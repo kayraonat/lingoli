@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Lingoli",
+    "slug": "dil-pratik",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "lingoli",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "com.anonymous.dilpratik",
+      "adaptiveIcon": {
+        "backgroundColor": "#352f44",
+        "foregroundImage": "./assets/images/icon.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#352f44",
+          "image": "./assets/images/lingoli-logo.png",
+          "imageWidth": 220
+        }
+      ],
+      "expo-web-browser",
+      "@react-native-google-signin/google-signin"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "f4a3eb19-3f6d-4af7-bdf6-05f091faf3ed"
+      }
+    }
+  }
+}
